@@ -1,4 +1,5 @@
 #**Webservices**
+_Cette section est obsolète et sera prochainement mise à jour_
 ## Configuration
 
 * Pour le moment, l'accès au serveur se fait (selon la configuration) à l'adresse: http://localhost:8080
