@@ -5,7 +5,7 @@ Référence à la classe Java : Extractor.java
 ## Etude des méthodes d'extraction et de l'utilisation
 
 Nous avions d'abord envisagé d'utiliser l'API Google Search Engine : 
-[https://developers.google.com/custom-search/](API Google)
+[API Google](https://developers.google.com/custom-search/)
 
 Or, cette API a ses limites : `For CSE users, the API provides 100 search queries per day for free. If you need more, you may sign up for billing in the API Console. Additional requests cost  $5 per 1000 queries, up to 10k queries per day.`
 
