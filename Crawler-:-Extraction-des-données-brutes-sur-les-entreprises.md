@@ -22,7 +22,7 @@ La méthode extract de la classe prend en paramètre le nom d'une entreprise et 
 Via la librairie Gson nous pourrons donc à loisir utiliser la sortie comme des JavaBeans ou comme un objet Json.
 
 Nous en avons fait un WebService pour plus de portabilité et compatibilité avec l'architecture du projet.
-
+[Docu WebService](https://github.com/NacimKACEL/PFE-INFO3-CONIX/wiki/Webservices)
 To-do et limites : 
 - Le Web Scraping peut être considéré par le moteur de recherche (Google ou autre) comme un robot et peut donc être banni car on utilise les ressources sans directement payer.
 - Le web scraping est sujet à certaines règles de structure html, autrement dit, si demain les courtes descriptions ne sont plus dans une 'div' avec la classe 'description' l'outil ne fonctionnerait pas.
