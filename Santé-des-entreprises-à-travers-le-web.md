@@ -1,6 +1,6 @@
 # En-tête 
 * projet de fin d'étude d'ingénieur informatique
-* Nom et prénom du demandeur : Elkhader FATNI
+* Prénom et Nom du demandeur : Elkhader FATNI
 * Entreprise : CONIX
 * Ecole : Sup Galilée Université Paris 13
 
