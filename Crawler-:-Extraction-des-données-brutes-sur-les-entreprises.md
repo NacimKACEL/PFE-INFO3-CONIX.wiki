@@ -1,4 +1,6 @@
-Classe Java : Extractor.java
+
+Référence à la classe Java : Extractor.java
+(dans le BackEnd)
 
 ## Etude des méthodes d'extraction et de l'utilisation
 
@@ -13,3 +15,17 @@ Autrement dit, 100 requêtes gratuites par jour.
 
 En supposant que les clients terminaux seront une **vingtaine** d'usagers, travaillant 5j/7 et effectuant en moyenne 10 recherches par jour (même entreprise ou non), on arrive déjà à devoir souscrire à une option payante.
 C'est pourquoi nous avons recherché une solution alternative et sommes arrivés au Web Scraping.
+
+## Précision sur le code
+
+La méthode extract de la classe prend en paramètre le nom d'une entreprise et retourne une ArrayList d'Articles. (Chacun ayant pour attributs (title, link, description)).
+Via la librairie Gson nous pourrons donc à loisir utiliser la sortie comme des JavaBeans ou comme un objet Json.
+
+Nous en avons fait un WebService pour plus de portabilité et compatibilité avec l'architecture du projet.
+
+To-do et limites : 
+- Le Web Scraping peut être considéré par le moteur de recherche (Google ou autre) comme un robot et peut donc être banni car on utilise les ressources sans directement payer.
+- Le web scraping est sujet à certaines règles de structure html, autrement dit, si demain les courtes descriptions ne sont plus dans une 'div' avec la classe 'description' l'outil ne fonctionnerait pas.
+- Un fichier de configuration sera établi afin de paramétrer le moteur de recherche et/ou élargissement aux tweets, augmenter le nombre de résultats (actuellement 10)...
+- Des biais inhérents à la recherche existent (ex : Une recherche portant sur Orange sur Google conduit a des résultats sur les fruits, ...) une solution serait que lors de la recherche on rajoute 'manuellement' le mot entreprise mais cela peut tout de même conduire à du bruit.
+- Enfin, actuellement, nous ne récupérons que le titre, le lien et la courte description du moteur de recherche pour chaque lien (pas l'article) et il nous faudrait donc trouver une solution **gratuite** et automatique à cet effet.
