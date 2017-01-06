@@ -29,3 +29,9 @@ To-do et limites :
 - Un fichier de configuration sera établi afin de paramétrer le moteur de recherche et/ou élargissement aux tweets, augmenter le nombre de résultats (actuellement 10)...
 - Des biais inhérents à la recherche existent (ex : Une recherche portant sur Orange sur Google conduit a des résultats sur les fruits, ...) une solution serait que lors de la recherche on rajoute 'manuellement' le mot entreprise mais cela peut tout de même conduire à du bruit.
 - Enfin, actuellement, nous ne récupérons que le titre, le lien et la courte description du moteur de recherche pour chaque lien (pas l'article) et il nous faudrait donc trouver une solution **gratuite** et automatique à cet effet.
+
+- Updates du 06-01-17
+1. Les articles sont également récupérés grâce à l'aide de la librairie [BoilerPipe](boilerpipe-web.appspot.com) (des erreurs d'extraction peuvent néanmoins survenir car tous les sites d'informations n'ont pas une structure plus ou moins homogène et l'outil repose sur une heuristique). ! Important ! Nous avons récupéré le code source et modifié puis refait un jar (ce dernier n'est donc pas géré par maven) et il faudra donc l'ajouter manuellement...
+Ce processus conduit du coup à une multiplication du temps de traitement par 4, équivalent ainsi à un temps d'exécution de l'ordre de 7-8s.
+
+2. Pour améliorer la pertinence de la recherche, on a une base de secteurs d'activités des entreprises du CAC40 [ici](https://fr.wikipedia.org/wiki/CAC_40#Composition.5B15.5D).
