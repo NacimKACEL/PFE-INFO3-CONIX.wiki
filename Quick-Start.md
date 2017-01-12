@@ -6,12 +6,12 @@ Pré-requis :
 Nous vous recommandons d'utiliser éclipse
 [Eclipse Git documentation](http://www.vogella.com/tutorials/EclipseGit/article.html#clone-project)
 
-Placez vous dans la partie backend ( répertoire : pfe-info3-conix)
+Placez vous dans la partie front ( répertoire : PFE-CONIX-INFO3)
 `npm install
  npm start
 `
 
-Placez vous dans la partie front ( répertoire : PFE-INFO3-CONIX)
+Placez vous dans la partie backend ( répertoire : pfe-info3-conix)
 - ajoutez le projet au serveur
 - maven update project
 - mettre à jour le build path
