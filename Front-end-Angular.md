@@ -6,7 +6,7 @@ Le code du front-end est totalement codé en TypeScript comme le recommande Angu
 * Front/package.json : utilisé par NPM pour la construction du projet
 * Front/app/main.ts : pour bootstraper l'application
 * Front/app/app.module.ts : importation, déclaration des modules de l'application
-* Front/app/configuration.ts : déclare la configuration des webservices
+* Front/app/configuration.ts : déclare la configuration des webservices - en particulier, l'URL où le serveur d'extraction tourne
 
 ## Classe Article
 * Front/app/article.ts : modèle de la classe Article
