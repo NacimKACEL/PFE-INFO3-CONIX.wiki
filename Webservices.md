@@ -4,7 +4,7 @@
 
 * Pour le moment, l'accès au serveur se fait (selon la configuration) à l'adresse: http://localhost:8080
 
-* L'application sous Eclipse se retrouve mappé à l'adresse : SpringMavenHibernate/  
+* L'application sous Eclipse se retrouve mappée à l'adresse : SpringMavenHibernate/  
 
 ## Services
 
