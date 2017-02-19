@@ -4,7 +4,7 @@ On utilise des packages pour mettre en place la structure du code.
 On les retrouve dans /src/main/java et sont au nombre de 4 :
   1. **_com.controllers_**: contient les différents contrôleurs REST.
   2. **_com.dao_**: contient les classes gérant l'accès à la base de données.
-  3. **_com.models_**: contient les classes des JavaBeans. 
+  3. **_com.models_**: contient les classes des JavaBeans, dont la classe Extractor qui est le noyau pour l'extraction d'articles.
   4. **_com.services_**: contient les classes fournisseurs de services pour l'application.
 
 
@@ -28,7 +28,7 @@ On a recourt à deux fichiers de configuration principaux:
 
         * déclare et crée les Beans pour l'injection de dépendance.
 
-        * crée la DataSource pour la JDBC.
+        * crée la DataSource pour la JDBC. ( Informations sql à changer ici suivant votre configuration)
 
 3. **_pom.xml_**
 
