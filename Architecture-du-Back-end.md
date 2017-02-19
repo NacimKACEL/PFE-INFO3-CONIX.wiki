@@ -33,3 +33,14 @@ On a recourt à deux fichiers de configuration principaux:
 3. **_pom.xml_**
 
      fichier de déclaration de dépendances pour Maven
+
+## Les ressources
+       * entreprises.txt : contient la liste des entreprises du CAC40 avec leurs secteurs d'activités
+       * positifs.txt : contient une liste de mots positifs (entre autre axé sur l'économie - contenu à améliorer)
+       * negatifs.txt : contient une liste de mots négatifs (entre autre axé sur l'économie - contenu à améliorer)
+       * stopList.txt : contient une liste de mots vides (déterminants, conjonctions) (contenu à améliorer)
+       * posCorpus.csv : corpus (liste d'une vingtaine d'articles considérés comme positifs), ces articles ont été racinisés au préalable
+       * negCorpus.csv : corpus (liste d'une vingtaine d'articles considérés comme négatifs), ces articles ont été racinisés au préalable
+TODO : 
+- ajouter une fonctionnalité afin d'alimenter cette base de connaissance et réduire le bruit (retirer le nom de l'entreprise automatiquement)
+- utiliser une API si l'entreprise n'est pas dans la base
