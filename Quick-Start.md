@@ -17,3 +17,5 @@ Placez vous dans la partie backend ( répertoire : pfe-info3-conix)
 - mettre à jour le build path
 - mettre à jour le deployment assembly
 - lancez le serveur wildfly
+
+L'url du front est : localhost:3000/
